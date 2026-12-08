@@ -1,6 +1,175 @@
 # 💫 About Me:
-Professional Profile:<br>My career began in the Engineering and Infrastructure sector, where I pursued my passion for delivering large-scale projects within the Oil & Gas industry. Working with Bharat Petroleum Corporation Limited (BPCL), a Fortune Global 500 energy company, I was involved in the construction, commissioning, maintenance, automation, and operational management of critical infrastructure assets across terminals, depots, refineries, and retail networks.<br><br>During this time, I managed capital investment programs, delivered automation projects, led cross-functional stakeholder engagements, supported critical operational assets, and developed a deep understanding of governance, risk, safety, project delivery, and business operations. These experiences established a strong leadership foundation that continues to shape my approach to solving complex organisational challenges.<br><br>While engineering provided a rewarding career path, I became increasingly fascinated by the role technology and data could play in transforming businesses. This curiosity led me into Retail Automation, Digital Transformation, Business Intelligence, and eventually Artificial Intelligence—where I discovered the perfect intersection between analytical thinking, business strategy, technology innovation, and problem-solving.<br><br>Over the last decade, I have successfully evolved from an Engineering Professional into a trusted Data & Analytics leader, delivering enterprise reporting solutions, business intelligence platforms, workflow automation initiatives, data governance frameworks, spatial analytics solutions, and AI-powered products that enable organisations to make better decisions and achieve measurable business outcomes.<br><br>Today, I specialise in helping organisations modernise their analytics capabilities by leveraging Microsoft Fabric, Power BI, Databricks, Artificial Intelligence, Data Engineering, and Enterprise Reporting platforms. My passion lies in democratizing analytics, empowering business users through self-service insights, and building intelligent solutions that transform data into strategic business value.Leadership & Innovation Focus<br>I am particularly passionate about developing innovative AI-powered products that simplify complex business processes, automate decision support, strengthen governance, and unlock value from organisational data. My recent work includes AI-driven reporting solutions, intelligent Power BI dashboard summarisation platforms, enterprise analytics products, and business process automation initiatives designed to improve productivity and decision-making across organisations.<br><br>Core Capabilities:<br>Artificial Intelligence & Generative AI<br>Enterprise Analytics Strategy<br>Business Intelligence Leadership<br>Microsoft Fabric<br>Power BI & Executive Reporting<br>Azure Databricks<br>Data Governance & Quality Management<br>Digital Transformation<br>Data Engineering & ETL Solutions<br>SQL & DAX Development<br>Microsoft Power Platform<br>GIS & Spatial Analytics (FME Flow)<br>Stakeholder Management<br>Project & Asset Management<br><br>Career Highlights:<br>13+ years of experience spanning Engineering, Infrastructure, Oil & Gas, Analytics, AI and Digital Transformation.<br>Delivered large-scale capital infrastructure, automation and operational improvement projects within BPCL.<br>Senior Business Analyst and Senior Business Intelligence Developer across Australia and New Zealand.<br>Designed and implemented enterprise reporting and business intelligence solutions supporting strategic decision-making.<br>Developed AI-powered analytics products to democratize access to business insights.<br>Extensive experience across Microsoft Fabric, Databricks, Power BI, SQL, GIS technologies and enterprise data ecosystems.<br>Strong track record of bridging the gap between business stakeholders and technical delivery teams.<br><br>Education & Certifications:<br>Master of Engineering (Engineering Management) – University of Wollongong<br>Bachelor of Technology (Electrical Engineering) – National Institute of Technology Silchar<br>IBM Business Intelligence (BI) Analyst Specialisation (Professional Certificate)<br>Advanced Data Visualization with Tableau<br>Lean Six Sigma Yellow Belt<br>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)<br>Oracle Cloud Infrastructure 2025 Certified AI Professional<br>Postman API Fundamentals Student Expert<br>Advanced Data Visualization with Tableau<br>Certified FME Professional<br>ISO 9001 Lead Auditor<br>Databricks - Generative AI Fundamentals<br>Professional Links<br>LinkedIn Profile<br>GradConnection Top100 Future Leaders 2021 featured<br>PowerBi Dashboard AI Summariser Sydney Water<br>Sydney Water Portfolio<br>Mission
+# Pranjal Choudhury
 
+### Enterprise AI | Data & Analytics | Digital Transformation | Engineering Management
+
+**Building intelligent solutions that connect technology, business strategy, and measurable outcomes.**
+
+---
+
+## 👨‍💻 Professional Profile
+
+My career began in the **Engineering and Infrastructure sector**, where I developed a passion for delivering large-scale projects within the Oil & Gas industry.
+
+Working with **Bharat Petroleum Corporation Limited (BPCL)**, a Fortune Global 500 energy company, I was involved in the construction, commissioning, maintenance, automation, and operational management of critical infrastructure assets across terminals, depots, refineries, and retail networks.
+
+During this time, I managed capital investment programs, delivered automation projects, led cross-functional stakeholder engagements, and supported critical operational assets.
+
+These experiences established a strong foundation in:
+
+- Engineering and infrastructure delivery
+- Capital investment and project management
+- Operational excellence and automation
+- Governance, risk, and safety
+- Business operations and stakeholder leadership
+
+My growing interest in technology and data led me into **Retail Automation, Digital Transformation, Business Intelligence, and Artificial Intelligence**.
+
+Over the last decade, I have evolved from an engineering professional into a Data & Analytics specialist, delivering enterprise reporting solutions, business intelligence platforms, workflow automation initiatives, data governance frameworks, spatial analytics solutions, and AI-powered products.
+
+Today, my focus is on helping organisations modernise their analytics capabilities through **Microsoft Fabric, Power BI, Databricks, Artificial Intelligence, Data Engineering, and Enterprise Reporting**.
+
+I am particularly interested in how organisations can move beyond AI experimentation to develop intelligent, trustworthy systems that deliver measurable business value.
+
+---
+
+## 🚀 Leadership & Innovation Focus
+
+My professional interests sit at the intersection of:
+
+**Enterprise AI Strategy • AI Engineering • Data & Analytics Transformation • AI Governance • Intelligent Business Applications**
+
+I am passionate about developing AI-powered products that:
+
+- Simplify complex business processes.
+- Improve access to enterprise information.
+- Automate analytical workflows.
+- Strengthen data quality and governance.
+- Support evidence-based business decisions.
+- Translate technical capabilities into measurable business outcomes.
+
+My recent work and experimentation include AI-assisted reporting, Power BI dashboard summarisation, enterprise analytics applications, and business process automation.
+
+I am also exploring advanced AI applications involving intelligent agents, predictive analytics, digital twins, and AI-enabled infrastructure project controls.
+
+---
+
+## 🧠 Core Capabilities
+
+| Area | Technologies & Capabilities |
+|---|---|
+| **Artificial Intelligence** | Generative AI, AI Agents, Intelligent Automation |
+| **Enterprise Analytics** | Analytics Strategy, Business Intelligence, Executive Reporting |
+| **Data Platforms** | Microsoft Fabric, Azure Databricks, Data Engineering |
+| **Business Intelligence** | Power BI, DAX, SQL, Data Modelling |
+| **Data Management** | Data Quality, Governance, ETL, Data Transformation |
+| **Automation** | Microsoft Power Platform, Workflow Automation |
+| **Spatial Analytics** | GIS, FME Flow, Spatial Data |
+| **Business & Leadership** | Digital Transformation, Stakeholder Management, Project & Asset Management |
+
+---
+
+## 🏗️ Engineering & Infrastructure Background
+
+My engineering experience provides a practical foundation for applying AI and analytics to complex infrastructure environments.
+
+**Industry experience includes:**
+
+- Oil & Gas infrastructure
+- Refinery and terminal operations
+- Capital project delivery
+- Engineering automation
+- Construction and commissioning
+- Asset management
+- Operational improvement
+- Project governance and risk management
+
+I am particularly interested in combining this experience with AI, predictive analytics, and digital twin technologies to support better infrastructure decisions.
+
+---
+
+## 💼 Career Highlights
+
+- **13+ years of professional experience** spanning Engineering, Infrastructure, Oil & Gas, Analytics, AI, and Digital Transformation.
+- Delivered capital infrastructure, automation, and operational improvement initiatives within BPCL.
+- Worked as a Senior Business Analyst and Senior Business Intelligence Developer across Australia and New Zealand.
+- Designed enterprise reporting and business intelligence solutions supporting strategic decision-making.
+- Developed AI-powered analytics prototypes aimed at making business insights more accessible.
+- Worked across Microsoft Fabric, Databricks, Power BI, SQL, GIS, and enterprise data ecosystems.
+- Built experience connecting business requirements with technical implementation.
+
+---
+
+## 🤖 AI Engineering & Portfolio Initiatives
+
+I am developing a portfolio of AI engineering projects using publicly available or synthetic datasets.
+
+The focus is on demonstrating practical AI architecture, implementation, evaluation, governance, and business value.
+
+| Initiative | Focus | Status |
+|---|---|---|
+| **Enterprise AI Analytics Agent** | Agentic analytics, schema detection, data quality, SQL automation | Planned |
+| **AI Governance & Assurance Lab** | AI risk assessment, evaluation, monitoring, responsible deployment | Planned |
+| **Power BI AI Architect** | Semantic model analysis, DAX optimisation, PBIP automation | Planned |
+| **ConstructionTwin AI** | 3D/5D construction simulation, predictive scheduling, cost forecasting | Planned |
+
+These projects are intended to demonstrate how AI can be designed, evaluated, and applied to real business problems.
+
+Project repositories, architecture documentation, and demonstrations will be linked as development progresses.
+
+---
+
+## 🎓 Education
+
+**Master of Engineering (Engineering Management)**  
+University of Wollongong, Australia
+
+**Bachelor of Technology (Electrical Engineering)**  
+National Institute of Technology Silchar, India
+
+---
+
+## 🏅 Professional Certifications
+
+### Microsoft & Data Analytics
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+- IBM Business Intelligence Analyst Professional Certificate
+- Advanced Data Visualization with Tableau
+
+### Artificial Intelligence & Cloud
+- Databricks Certified Generative AI Engineer Associate
+- Oracle Cloud Infrastructure 2025 Certified AI Professional
+- Databricks Generative AI Fundamentals
+- Postman API Fundamentals Student Expert
+
+### Engineering, Quality & Automation
+- Certified FME Professional
+- ISO 9001 Lead Auditor
+- Lean Six Sigma Yellow Belt
+
+---
+
+## 🔗 Professional Links
+
+**LinkedIn**  
+[Connect with me on LinkedIn](https://www.linkedin.com/in/pranjalch)
+
+**GitHub**  
+[Explore my repositories](https://github.com/pchoudhury007)
+
+**Portfolio**  
+[View my portfolio](https://pchoudhury007.github.io/SWCportfolio/)
+
+**University Recognition**  
+[GradConnection Top100 Future Leaders 2021](https://www.uow.edu.au/media/2021/uow-engineering-student-a-finalist-in-annual-gradconnection-top-100-awards.php)
+
+---
+
+## 🎯 My Mission
+
+> To lead the creation of intelligent data, analytics, and AI solutions that transform information into insight, insight into action, and action into measurable business impact.
+
+**My perspective:** The future belongs to organisations that effectively combine human expertise, trusted data, and Artificial Intelligence to make smarter, faster, and more impactful decisions.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/learnaiwithpc) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjalch) 
